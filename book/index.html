@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Book a Design Consult — Yellowwood Atelier | 20 Minutes with Tara</title>
+<meta name="twitter:image" content="https://yellowwoodatelier.com/assets/og-card.jpg?v=2"/>
+
+<meta name="description" content="Book a 20-minute design consultation with Tara Sprakel, principal designer at Yellowwood Atelier. We walk your listing together and map what makes your short-term rental leave the pack."/>
+<link rel="canonical" href="https://yellowwoodatelier.com/book/"/>
+
+<meta property="og:title" content="Book a Design Consult — Yellowwood Atelier"/>
+<meta property="og:description" content="Twenty minutes with Tara. Walk your listing, mark what stays and what goes, and find the moment your cabin leaves the pack."/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://yellowwoodatelier.com/assets/og-card.jpg?v=2"/>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","@id":"https://yellowwoodatelier.com/book/#page","name":"Book a design consultation","url":"https://yellowwoodatelier.com/book/","potentialAction":{"@type":"ReserveAction","target":"https://calendar.google.com/calendar/appointments/schedules/AcZssZ0T0GReLVca80dhzGYsQ4olHbFFjmGZT9EVuQNCZksf8D_TuvINM501FkTL9qP6Zx31HFoUQC8_","name":"Book a 20-minute design consultation"}}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --forest: #253026; --bone: #F6F4EE; --gold: #D4A937; --clay: #DBA39D;
+  --sage: #69715E; --mist: #A7B6C2; --gray: #525C53; --rule: #E8E5DC; --ink: #1A1D1B;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+
+  /* Tree-ring / topo background — algorithmically smoothed organic wood-grain pattern (Catmull-Rom auto-tangents). Lives at Brand Kit/04_Brand_Elements/SVG/TreeRings_v2.svg for reuse across all pages. */
+  --tree-rings: url("/assets/TreeRings_v3.svg");
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); font-weight: 400; font-size: 16px; line-height: 1.55; color: var(--forest); background: var(--bone); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.eyebrow { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
+/* Readability protection — gold text fails on clay & mist backgrounds. Covers both inline-style AND class-based backgrounds. */
+.scope .eyebrow,
+section[style*="background: var(--clay)"] .eyebrow,
+section[style*="background: var(--mist)"] .eyebrow,
+.narrative.mist .eyebrow,
+.narrative.clay .eyebrow,
+.apply .eyebrow,
+.cta-card .eyebrow { color: var(--forest); }
+
+nav { position: fixed; top: 0; left: 0; right: 0; z-index: 50; padding: 22px 5vw; display: flex; justify-content: space-between; align-items: center; color: var(--forest); background: rgba(246,244,238,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+.logo-img { height: 50px; width: auto; }
+nav ul { list-style: none; display: flex; gap: 32px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 400; }
+nav ul a:hover { color: var(--clay); transition: color .3s; }
+nav ul a.active { color: var(--clay); }
+@media (max-width: 800px) { nav ul { display: none; } }
+
+/* SUBHERO — typographic, tree-rings as full-block texture */
+.subhero { position: relative; padding: 200px 5vw 100px; background: var(--forest); color: var(--bone); overflow: hidden; }
+.subhero::before { content: ''; position: absolute; inset: 0; background-image: var(--tree-rings); background-size: 800px 800px; background-position: 75% 50%; background-repeat: no-repeat; opacity: 0.12; pointer-events: none; filter: invert(1); }
+.subhero-content { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; }
+.subhero h1 { font-family: var(--font-sans); font-weight: 300; font-size: clamp(48px, 6vw, 88px); line-height: 1.05; letter-spacing: -0.015em; margin: 28px 0 24px; color: var(--bone); max-width: 1100px; }
+.subhero h1 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--clay); }
+.subhero-rule { width: 64px; height: 1px; background: var(--gold); margin: 36px 0 28px; }
+.subhero p { max-width: 680px; font-family: var(--font-serif); font-style: italic; font-size: clamp(17px, 1.4vw, 21px); line-height: 1.55; color: rgba(246,244,238,0.8); }
+
+/* OPENING SECTION — bio + portrait */
+.intro { padding: 110px 5vw; background: var(--bone); position: relative; overflow: hidden; }
+.intro::before { content: ''; position: absolute; top: -20%; right: -10%; width: 700px; height: 700px; background-image: var(--tree-rings); background-size: contain; background-repeat: no-repeat; opacity: 0.04; pointer-events: none; }
+.intro-grid { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 5fr 4fr; gap: 80px; align-items: start; }
+.intro-text h2 { font-family: var(--font-sans); font-weight: 300; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.1; letter-spacing: -0.005em; margin-top: 20px; margin-bottom: 28px; color: var(--forest); }
+.intro-text h2 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; }
+.intro-text p { font-size: clamp(17px, 1.4vw, 19px); line-height: 1.7; color: var(--forest); margin-bottom: 22px; }
+.intro-text p.standfirst { font-family: var(--font-serif); font-style: italic; font-size: clamp(22px, 2vw, 26px); line-height: 1.45; color: var(--sage); padding-left: 22px; border-left: 2px solid var(--clay); margin: 28px 0; }
+
+.portrait-frame { position: relative; padding-bottom: 0; }
+.portrait-frame img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+.portrait-frame .portrait-bg { position: absolute; bottom: -32px; right: -32px; width: 220px; height: 220px; background-image: var(--tree-rings); background-size: contain; background-repeat: no-repeat; opacity: 0.18; z-index: -1; }
+.portrait-frame .placeholder { width: 100%; aspect-ratio: 3/4; background: linear-gradient(135deg, var(--mist) 0%, var(--sage) 100%); display: flex; align-items: flex-end; justify-content: center; padding: 28px; color: var(--bone); font-family: var(--font-serif); font-style: italic; font-size: 15px; text-align: center; line-height: 1.5; }
+.portrait-caption { margin-top: 16px; font-family: var(--font-serif); font-style: italic; font-size: 14px; color: var(--gray); text-align: center; }
+
+@media (max-width: 900px) { .intro-grid { grid-template-columns: 1fr; gap: 50px; } }
+
+/* CREDIBILITY STRIP — three numbers */
+.cred { background: var(--ink); color: var(--bone); padding: 70px 5vw; }
+.cred-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.cred-stat { text-align: center; }
+.cred-num { font-family: var(--font-sans); font-weight: 300; font-size: clamp(38px, 4.4vw, 56px); line-height: 1; letter-spacing: -0.02em; color: var(--gold); margin-bottom: 12px; }
+.cred-num em { font-family: var(--font-serif); font-style: italic; font-size: 0.7em; color: var(--clay); }
+.cred-lbl { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(246,244,238,0.78); font-weight: 500; line-height: 1.4; }
+@media (max-width: 800px) { .cred-inner { grid-template-columns: 1fr; gap: 30px; } }
+
+/* NARRATIVE SECTIONS */
+.narrative { padding: 110px 5vw; position: relative; overflow: hidden; }
+.narrative.bone { background: var(--bone); }
+.narrative.mist { background: var(--mist); background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.85  0 0 0 0 0.82  0 0 0 0 0.75  0 0 0 0.06 0'/></filter><rect width='220' height='220' filter='url(%23n)' opacity='0.55'/></svg>"); background-blend-mode: multiply; }
+.narrative.forest { background: var(--forest); color: var(--bone); }
+.narrative .ring-bg { position: absolute; pointer-events: none; opacity: 0.05; background-image: var(--tree-rings); background-size: contain; background-repeat: no-repeat; }
+.narrative .ring-bg.tl { top: -15%; left: -10%; width: 600px; height: 600px; }
+.narrative .ring-bg.br { bottom: -20%; right: -15%; width: 700px; height: 700px; }
+.narrative.forest .ring-bg { filter: invert(1); opacity: 0.07; }
+.narrative-inner { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; }
+.narrative h2 { font-family: var(--font-sans); font-weight: 300; font-size: clamp(32px, 3.4vw, 48px); line-height: 1.15; margin-top: 18px; margin-bottom: 26px; }
+.narrative h2 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; }
+.narrative p { font-size: clamp(17px, 1.4vw, 19px); line-height: 1.7; margin-bottom: 22px; }
+.narrative.forest h2 { color: var(--bone); }
+.narrative.forest p { color: rgba(246,244,238,0.85); }
+.narrative blockquote { font-family: var(--font-serif); font-style: italic; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.4; margin: 36px 0; padding: 0 32px; text-align: center; color: inherit; }
+.narrative blockquote::before { content: '“'; font-size: 64px; color: var(--gold); display: block; line-height: 0.5; margin-bottom: 20px; }
+
+/* PHILOSOPHY GRID */
+.philosophy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 36px 0; }
+.philosophy-card { background: var(--bone); border: 1px solid var(--rule); border-left: 3px solid var(--gold); padding: 28px 30px; }
+.philosophy-card .num { font-family: var(--font-serif); font-style: italic; font-size: 28px; color: var(--gold); line-height: 1; margin-bottom: 10px; }
+.philosophy-card h3 { font-size: 14px; font-weight: 500; color: var(--forest); margin-bottom: 10px; letter-spacing: 0.02em; }
+.philosophy-card p { font-size: 14.5px; line-height: 1.55; color: var(--gray); margin: 0; }
+@media (max-width: 700px) { .philosophy-grid { grid-template-columns: 1fr; } }
+
+/* FATHER'S LEGACY CALLOUT */
+.legacy { background: var(--sage); color: var(--bone); padding: 100px 5vw; position: relative; overflow: hidden; }
+.legacy .ring-bg { position: absolute; top: -25%; left: -8%; width: 650px; height: 650px; background-image: var(--tree-rings); background-size: contain; background-repeat: no-repeat; opacity: 0.1; pointer-events: none; filter: invert(1); }
+.legacy-inner { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; text-align: center; }
+.legacy h2 { font-family: var(--font-sans); font-weight: 300; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.1; margin: 22px 0 24px; color: var(--bone); }
+.legacy h2 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--clay); }
+.legacy p { font-size: clamp(17px, 1.4vw, 19px); line-height: 1.7; color: rgba(246,244,238,0.88); margin-bottom: 22px; }
+
+/* APPLY CTA */
+.apply { padding: 130px 5vw; background: var(--clay); color: var(--forest); text-align: center; position: relative; overflow: hidden; }
+.apply::before { content: ''; position: absolute; inset: 0; background-image: var(--tree-rings); background-size: 900px 900px; background-position: center; background-repeat: no-repeat; opacity: 0.06; pointer-events: none; }
+.apply-inner { position: relative; z-index: 2; max-width: 760px; margin: 0 auto; }
+.apply h2 { font-family: var(--font-sans); font-weight: 300; font-size: clamp(36px, 5vw, 64px); line-height: 1.1; margin: 22px 0 24px; }
+.apply h2 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; }
+.apply p { font-size: 17px; line-height: 1.7; color: var(--forest); margin-bottom: 32px; max-width: 540px; margin-left: auto; margin-right: auto; }
+.apply .cta { display: inline-block; padding: 18px 38px; background: var(--forest); color: var(--bone); font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; transition: background .3s ease; }
+.apply .cta:hover { background: var(--ink); }
+
+footer { background: var(--forest); color: var(--bone); padding: 70px 5vw 32px; }
+.foot-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+.foot-logo { width: 110px; filter: brightness(2); }
+.foot-links { display: flex; gap: 28px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; flex-wrap: wrap; }
+.foot-links a { color: rgba(246,244,238,0.7); }
+.foot-links a:hover { color: var(--clay); }
+.foot-copy { font-size: 12px; color: rgba(246,244,238,0.5); margin-top: 30px; text-align: center; padding-top: 24px; border-top: 1px solid rgba(246,244,238,0.1); }
+</style>
+<style id="yw-nav-css">
+.yw-nav{position:sticky;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 5vw;margin:0;min-height:70px;background:rgba(246,244,238,0.97);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid #e4dfd2;box-sizing:border-box}
+.yw-nav *{box-sizing:border-box}
+.yw-nav .yw-logo{display:flex;align-items:center;flex:0 0 auto;padding:0;border:0}
+.yw-nav .yw-logo img{height:42px;width:auto;display:block}
+.yw-nav .yw-links{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:28px}
+.yw-nav .yw-links li{margin:0;padding:0}
+.yw-nav .yw-links a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:#253026;text-decoration:none;white-space:nowrap;transition:color .2s;background:none;border:0}
+.yw-nav .yw-links a:hover,.yw-nav .yw-links a.active{color:#D4A937}
+.yw-nav .yw-links a.yw-cta{color:#8a6d2f}
+.yw-nav .yw-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;padding:9px;background:none;border:0;cursor:pointer;flex:0 0 auto}
+.yw-nav .yw-toggle span{display:block;height:2px;width:100%;background:#253026;border-radius:2px;transition:transform .3s,opacity .3s}
+.yw-nav.open .yw-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.yw-nav.open .yw-toggle span:nth-child(2){opacity:0}
+.yw-nav.open .yw-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:880px){
+ .yw-nav{flex-wrap:wrap;gap:0}
+ .yw-nav .yw-toggle{display:flex;margin-left:auto}
+ .yw-nav .yw-links{order:3;flex-basis:100%;width:100%;flex-direction:column;align-items:stretch;gap:0;max-height:0;overflow:hidden;transition:max-height .34s ease}
+ .yw-nav.open .yw-links{max-height:80vh;margin-top:6px}
+ .yw-nav .yw-links a{display:block;padding:14px 2px;font-size:13px;letter-spacing:.16em;border-top:1px solid rgba(37,48,32,.08)}
+}
+@media print{.yw-nav{display:none}}
+</style>
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- Google tag (gtag.js) — GA4 G-D2PPJFC884 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D2PPJFC884"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D2PPJFC884');
+  </script>
+  <!-- HubSpot tracking (Yellowwood Atelier, portal 246883965) -->
+  <script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/246883965.js"></script>
+<link rel="stylesheet" href="/assets/refresh.css?v=1">
+<style>.post-figure{margin:44px 0 48px}.post-figure img{width:100%;display:block;object-fit:cover;aspect-ratio:16/9}.post-figure.arch{max-width:420px}.post-figure.arch img{aspect-ratio:4/5;border-radius:999px 999px 0 0}</style>
+</head>
+<body>
+
+<nav class="yw-nav" aria-label="Primary navigation">
+<a href="/" class="yw-logo" aria-label="Yellowwood Atelier — home"><img src="/assets/Yellowwood_Atelier_Horizontal_fullcolor_512.png" alt="Yellowwood Atelier"></a>
+<button class="yw-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<ul class="yw-links">
+<li><a href="/about.html">About</a></li>
+<li><a href="/design.html">Design</a></li>
+<li><a href="/branding.html">Branding</a></li>
+<li><a href="/investment.html">Investment</a></li>
+<li><a href="/portfolio.html">Portfolio</a></li>
+<li><a href="/journal.html">Journal</a></li>
+<li><a href="/setup-checklist.html">Checklist</a></li>
+<li><a href="/index.html#apply">Apply</a></li>
+<li><a href="/book/" class="yw-cta">Book a Consult</a></li>
+</ul>
+</nav>
+
+<style>
+.bk-hero{background:var(--forest);color:var(--bone);padding:110px 5vw 90px;position:relative;overflow:hidden}
+.bk-hero::before{content:'';position:absolute;inset:0;background-image:var(--tree-rings);background-size:800px 800px;background-position:85% 40%;background-repeat:no-repeat;opacity:.1;filter:invert(1);pointer-events:none}
+.bk-wrap{position:relative;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
+.bk-hero h1{font-family:var(--font-sans);font-weight:300;font-size:clamp(42px,5vw,72px);line-height:1.04;letter-spacing:-.015em;margin:26px 0 22px;color:var(--bone)}
+.bk-hero h1 em{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--clay)}
+.bk-rule{width:64px;height:1px;background:var(--gold);margin:30px 0 26px}
+.bk-lede{font-family:var(--font-serif);font-style:italic;font-size:clamp(18px,1.5vw,22px);line-height:1.55;color:rgba(246,244,238,.85);max-width:520px}
+.bk-list{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid rgba(203,187,160,.35)}
+.bk-list li{display:flex;gap:22px;padding:18px 0;border-bottom:1px solid rgba(203,187,160,.35);font-size:16px;line-height:1.5;color:rgba(246,244,238,.9)}
+.bk-list li span{font-family:var(--font-serif);font-size:22px;color:var(--clay);min-width:34px}
+.bk-meta{margin-top:30px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#CBBBA0}
+.bk-cal{background:var(--bone);border:1px solid #CBBBA0;display:flex;flex-direction:column}
+.bk-cal iframe{width:100%;height:680px;border:0;display:block}
+.bk-fallback{padding:16px 22px;border-top:1px solid #e4dfd2;font-size:13px;color:var(--gray);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.bk-fallback a{color:var(--forest);border-bottom:1px solid var(--gold);font-weight:500}
+.bk-btn{display:inline-flex;align-items:center;gap:14px;margin-top:34px;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--forest);background:var(--gold);padding:20px 34px;border:1px solid var(--gold);transition:background .3s,color .3s,gap .3s}
+.bk-btn:hover{background:transparent;color:var(--bone);gap:20px}
+@media (max-width:900px){.bk-wrap{grid-template-columns:minmax(0,1fr);gap:44px}.bk-hero{padding:80px 6vw 60px}}
+</style>
+
+<!-- ─── BOOK A CONSULT ─────────────────────────────── -->
+<header class="bk-hero">
+  <div class="bk-wrap">
+    <div>
+      <span class="eyebrow" style="color: var(--gold);">Design consultation</span>
+      <h1>Twenty minutes.<br/>One cabin that <em>leaves the pack</em>.</h1>
+      <div class="bk-rule"></div>
+      <p class="bk-lede">A one-on-one call with Tara, principal designer at Yellowwood Atelier. No junior designer, no sales script. Bring your listing link and we'll look at it together.</p>
+      <ul class="bk-list">
+        <li><span>01</span>We walk your listing and mark what stays and what goes.</li>
+        <li><span>02</span>We find your All the Difference moment: the one feature guests will book you for.</li>
+        <li><span>03</span>You get a fixed proposal within 48 hours.</li>
+      </ul>
+      <p class="bk-meta">Thursdays &middot; 10am&ndash;3pm Central &middot; Google Meet</p>
+      <a class="bk-btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0T0GReLVca80dhzGYsQ4olHbFFjmGZT9EVuQNCZksf8D_TuvINM501FkTL9qP6Zx31HFoUQC8_" target="_blank" rel="noopener" data-ev="book_click">Choose a time <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="bk-cal">
+      <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0T0GReLVca80dhzGYsQ4olHbFFjmGZT9EVuQNCZksf8D_TuvINM501FkTL9qP6Zx31HFoUQC8_?gv=true" title="Book a 20-minute Yellowwood Atelier design consultation" loading="lazy"></iframe>
+      <div class="bk-fallback"><span>Calendar not loading?</span><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0T0GReLVca80dhzGYsQ4olHbFFjmGZT9EVuQNCZksf8D_TuvINM501FkTL9qP6Zx31HFoUQC8_" target="_blank" rel="noopener" data-ev="book_click">Open it in a new tab</a></div>
+    </div>
+  </div>
+</header>
+
+<section class="narrative bone">
+  <div class="ring-bg br"></div>
+  <div class="narrative-inner">
+    <span class="eyebrow">Before the call</span>
+    <h2>Have your <em>listing link</em> handy.</h2>
+    <p>Most owners we work with run their properties remotely, so there's no walkthrough to schedule. A listing link is enough. If you have a floor plan or a Matterport scan, bring that too. Buying? Send the Zillow link and we'll design during escrow so the property is ready the day you close.</p>
+    <p>Not ready for a call? <a href="/index.html#apply" style="border-bottom:1px solid var(--gold)">Apply to work with the studio</a> or try the <a href="/budget-estimator.html" style="border-bottom:1px solid var(--gold)">budget estimator</a> first.</p>
+  </div>
+</section>
+
+<script>
+document.querySelectorAll('[data-ev="book_click"]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','book_click',{location:'book_page'});});});
+</script>
+
+<footer>
+  <div class="foot-inner">
+    <img class="foot-logo" src="/assets/Yellowwood_Atelier_Horizontal_mono_bone_512.png" alt="Yellowwood Atelier"/>
+    <div class="foot-links">
+      <a href="/journal.html">Journal</a>
+      <a href="/design.html">Design</a>
+      <a href="/branding.html">Branding</a>
+      <a href="/investment.html">Investment</a>
+      <a href="/budget-estimator.html">Budget Estimator</a>
+      <a href="/index.html#apply">Apply</a>
+      <a href="/book/">Book a Consult</a>
+    </div>
+  </div>
+  <div class="foot-copy">&copy; 2026 Yellowwood Atelier &middot; A Yellowwood Real Estate brand</div>
+</footer>
+
+<script id="yw-nav-js">
+(function(){var n=document.querySelector('.yw-nav');if(!n)return;
+var t=n.querySelector('.yw-toggle');
+if(t)t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});
+var path=location.pathname.replace(/\/index\.html$/,'/');
+n.querySelectorAll('.yw-links a').forEach(function(a){
+ var ap=a.getAttribute('href');
+ if(ap&&ap.charAt(0)==='/'&&ap.indexOf('#')===-1){var lp=ap.replace(/\/index\.html$/,'/');if(lp===path)a.classList.add('active');}
+ a.addEventListener('click',function(){n.classList.remove('open');});
+});})();
+</script>
+</body>
+</html>
